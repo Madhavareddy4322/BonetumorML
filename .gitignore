@@ -1,0 +1,22 @@
+# Virtual environments
+Madhavareddy/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets and models
+*.h5
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+
+# Logs
+*.log
+logs/
